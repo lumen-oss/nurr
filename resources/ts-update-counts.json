@@ -14,7 +14,7 @@
     },
     {
       "key": "apex",
-      "value": 52
+      "value": 53
     },
     {
       "key": "arduino",
@@ -90,7 +90,7 @@
     },
     {
       "key": "clojure",
-      "value": 32
+      "value": 33
     },
     {
       "key": "cmake",
@@ -206,7 +206,7 @@
     },
     {
       "key": "elixir",
-      "value": 48
+      "value": 49
     },
     {
       "key": "elm",
@@ -638,7 +638,7 @@
     },
     {
       "key": "nix",
-      "value": 84
+      "value": 85
     },
     {
       "key": "nqc",
@@ -674,7 +674,7 @@
     },
     {
       "key": "pascal",
-      "value": 34
+      "value": 35
     },
     {
       "key": "passwd",
@@ -866,7 +866,7 @@
     },
     {
       "key": "scala",
-      "value": 70
+      "value": 71
     },
     {
       "key": "scfg",
@@ -906,11 +906,11 @@
     },
     {
       "key": "soql",
-      "value": 50
+      "value": 51
     },
     {
       "key": "sosl",
-      "value": 48
+      "value": 49
     },
     {
       "key": "sourcepawn",
@@ -958,7 +958,7 @@
     },
     {
       "key": "swift",
-      "value": 81
+      "value": 82
     },
     {
       "key": "sxhkdrc",
@@ -974,7 +974,7 @@
     },
     {
       "key": "t32",
-      "value": 66
+      "value": 67
     },
     {
       "key": "tablegen",
@@ -1174,7 +1174,7 @@
     },
     {
       "key": "sflog",
-      "value": 48
+      "value": 49
     },
     {
       "key": "gap",
@@ -1194,7 +1194,7 @@
     },
     {
       "key": "fsharp",
-      "value": 25
+      "value": 26
     },
     {
       "key": "ziggy",
@@ -1230,7 +1230,7 @@
     },
     {
       "key": "nu",
-      "value": 69
+      "value": 70
     },
     {
       "key": "runescript",
@@ -1238,7 +1238,7 @@
     },
     {
       "key": "circom",
-      "value": 3
+      "value": 4
     },
     {
       "key": "ipkg",
@@ -1270,7 +1270,7 @@
     },
     {
       "key": "kcl",
-      "value": 4
+      "value": 5
     },
     {
       "key": "tera",
@@ -1342,7 +1342,7 @@
     },
     {
       "key": "bpftrace",
-      "value": 14
+      "value": 15
     },
     {
       "key": "jjdescription",
