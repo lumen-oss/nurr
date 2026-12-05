@@ -58,7 +58,7 @@
     },
     {
       "key": "bitbake",
-      "value": 31
+      "value": 32
     },
     {
       "key": "blueprint",
@@ -238,7 +238,7 @@
     },
     {
       "key": "fennel",
-      "value": 38
+      "value": 39
     },
     {
       "key": "fidl",
@@ -294,7 +294,7 @@
     },
     {
       "key": "gitattributes",
-      "value": 32
+      "value": 33
     },
     {
       "key": "gitcommit",
@@ -530,7 +530,7 @@
     },
     {
       "key": "latex",
-      "value": 42
+      "value": 43
     },
     {
       "key": "ledger",
@@ -550,7 +550,7 @@
     },
     {
       "key": "liquidsoap",
-      "value": 41
+      "value": 42
     },
     {
       "key": "llvm",
@@ -602,7 +602,7 @@
     },
     {
       "key": "meson",
-      "value": 44
+      "value": 45
     },
     {
       "key": "mlir",
@@ -638,7 +638,7 @@
     },
     {
       "key": "nix",
-      "value": 85
+      "value": 86
     },
     {
       "key": "nqc",
@@ -934,7 +934,7 @@
     },
     {
       "key": "starlark",
-      "value": 33
+      "value": 34
     },
     {
       "key": "strace",
@@ -958,7 +958,7 @@
     },
     {
       "key": "swift",
-      "value": 82
+      "value": 83
     },
     {
       "key": "sxhkdrc",
@@ -994,7 +994,7 @@
     },
     {
       "key": "templ",
-      "value": 61
+      "value": 62
     },
     {
       "key": "terraform",
@@ -1082,7 +1082,7 @@
     },
     {
       "key": "v",
-      "value": 57
+      "value": 58
     },
     {
       "key": "vala",
@@ -1270,7 +1270,7 @@
     },
     {
       "key": "kcl",
-      "value": 5
+      "value": 6
     },
     {
       "key": "tera",
@@ -1294,7 +1294,7 @@
     },
     {
       "key": "c3",
-      "value": 22
+      "value": 23
     },
     {
       "key": "groq",
