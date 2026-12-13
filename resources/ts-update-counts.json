@@ -226,7 +226,7 @@
     },
     {
       "key": "erlang",
-      "value": 56
+      "value": 57
     },
     {
       "key": "facility",
@@ -326,7 +326,7 @@
     },
     {
       "key": "go",
-      "value": 45
+      "value": 46
     },
     {
       "key": "goctl",
@@ -606,7 +606,7 @@
     },
     {
       "key": "mlir",
-      "value": 114
+      "value": 115
     },
     {
       "key": "muttrc",
@@ -622,7 +622,7 @@
     },
     {
       "key": "nickel",
-      "value": 40
+      "value": 41
     },
     {
       "key": "nim",
@@ -686,7 +686,7 @@
     },
     {
       "key": "perl",
-      "value": 57
+      "value": 58
     },
     {
       "key": "php",
@@ -866,7 +866,7 @@
     },
     {
       "key": "scala",
-      "value": 71
+      "value": 72
     },
     {
       "key": "scfg",
@@ -890,7 +890,7 @@
     },
     {
       "key": "smali",
-      "value": 29
+      "value": 30
     },
     {
       "key": "smithy",
@@ -958,7 +958,7 @@
     },
     {
       "key": "swift",
-      "value": 83
+      "value": 84
     },
     {
       "key": "sxhkdrc",
@@ -974,7 +974,7 @@
     },
     {
       "key": "t32",
-      "value": 67
+      "value": 68
     },
     {
       "key": "tablegen",
@@ -1050,7 +1050,7 @@
     },
     {
       "key": "typespec",
-      "value": 36
+      "value": 37
     },
     {
       "key": "typoscript",
@@ -1098,7 +1098,7 @@
     },
     {
       "key": "vhdl",
-      "value": 67
+      "value": 68
     },
     {
       "key": "vhs",
