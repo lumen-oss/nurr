@@ -66,7 +66,7 @@
     },
     {
       "key": "bp",
-      "value": 32
+      "value": 33
     },
     {
       "key": "c",
@@ -74,7 +74,7 @@
     },
     {
       "key": "c_sharp",
-      "value": 54
+      "value": 56
     },
     {
       "key": "cairo",
@@ -94,7 +94,7 @@
     },
     {
       "key": "cmake",
-      "value": 43
+      "value": 44
     },
     {
       "key": "comment",
@@ -130,15 +130,15 @@
     },
     {
       "key": "cuda",
-      "value": 36
+      "value": 37
     },
     {
       "key": "cue",
-      "value": 35
+      "value": 36
     },
     {
       "key": "d",
-      "value": 37
+      "value": 38
     },
     {
       "key": "dart",
@@ -226,7 +226,7 @@
     },
     {
       "key": "erlang",
-      "value": 57
+      "value": 58
     },
     {
       "key": "facility",
@@ -326,7 +326,7 @@
     },
     {
       "key": "go",
-      "value": 46
+      "value": 47
     },
     {
       "key": "goctl",
@@ -434,7 +434,7 @@
     },
     {
       "key": "hurl",
-      "value": 35
+      "value": 36
     },
     {
       "key": "hyprlang",
@@ -550,7 +550,7 @@
     },
     {
       "key": "liquidsoap",
-      "value": 42
+      "value": 43
     },
     {
       "key": "llvm",
@@ -594,7 +594,7 @@
     },
     {
       "key": "menhir",
-      "value": 30
+      "value": 31
     },
     {
       "key": "mermaid",
@@ -654,11 +654,11 @@
     },
     {
       "key": "ocaml",
-      "value": 53
+      "value": 54
     },
     {
       "key": "ocaml_interface",
-      "value": 54
+      "value": 55
     },
     {
       "key": "ocamllex",
@@ -674,7 +674,7 @@
     },
     {
       "key": "pascal",
-      "value": 35
+      "value": 36
     },
     {
       "key": "passwd",
@@ -686,15 +686,15 @@
     },
     {
       "key": "perl",
-      "value": 58
+      "value": 59
     },
     {
       "key": "php",
-      "value": 58
+      "value": 59
     },
     {
       "key": "php_only",
-      "value": 62
+      "value": 63
     },
     {
       "key": "phpdoc",
@@ -746,7 +746,7 @@
     },
     {
       "key": "proto",
-      "value": 48
+      "value": 49
     },
     {
       "key": "prql",
@@ -786,7 +786,7 @@
     },
     {
       "key": "qmljs",
-      "value": 34
+      "value": 35
     },
     {
       "key": "query",
@@ -794,7 +794,7 @@
     },
     {
       "key": "r",
-      "value": 42
+      "value": 43
     },
     {
       "key": "racket",
@@ -810,7 +810,7 @@
     },
     {
       "key": "rbs",
-      "value": 34
+      "value": 35
     },
     {
       "key": "re2c",
@@ -838,7 +838,7 @@
     },
     {
       "key": "robot",
-      "value": 36
+      "value": 37
     },
     {
       "key": "robots",
@@ -846,7 +846,7 @@
     },
     {
       "key": "roc",
-      "value": 40
+      "value": 42
     },
     {
       "key": "ron",
@@ -866,7 +866,7 @@
     },
     {
       "key": "scala",
-      "value": 72
+      "value": 73
     },
     {
       "key": "scfg",
@@ -874,7 +874,7 @@
     },
     {
       "key": "scheme",
-      "value": 44
+      "value": 45
     },
     {
       "key": "scss",
@@ -974,7 +974,7 @@
     },
     {
       "key": "t32",
-      "value": 68
+      "value": 69
     },
     {
       "key": "tablegen",
@@ -1070,11 +1070,11 @@
     },
     {
       "key": "unison",
-      "value": 39
+      "value": 41
     },
     {
       "key": "usd",
-      "value": 31
+      "value": 32
     },
     {
       "key": "uxntal",
@@ -1098,7 +1098,7 @@
     },
     {
       "key": "vhdl",
-      "value": 68
+      "value": 69
     },
     {
       "key": "vhs",
@@ -1162,7 +1162,7 @@
     },
     {
       "key": "powershell",
-      "value": 54
+      "value": 55
     },
     {
       "key": "rescript",
@@ -1170,7 +1170,7 @@
     },
     {
       "key": "vrl",
-      "value": 30
+      "value": 31
     },
     {
       "key": "sflog",
@@ -1198,15 +1198,15 @@
     },
     {
       "key": "ziggy",
-      "value": 19
+      "value": 21
     },
     {
       "key": "ziggy_schema",
-      "value": 20
+      "value": 22
     },
     {
       "key": "superhtml",
-      "value": 39
+      "value": 40
     },
     {
       "key": "gren",
@@ -1246,7 +1246,7 @@
     },
     {
       "key": "idris",
-      "value": 3
+      "value": 4
     },
     {
       "key": "slim",
@@ -1254,11 +1254,11 @@
     },
     {
       "key": "razor",
-      "value": 7
+      "value": 8
     },
     {
       "key": "enforce",
-      "value": 16
+      "value": 17
     },
     {
       "key": "jinja",
@@ -1270,11 +1270,11 @@
     },
     {
       "key": "kcl",
-      "value": 6
+      "value": 7
     },
     {
       "key": "tera",
-      "value": 11
+      "value": 12
     },
     {
       "key": "blade",
@@ -1282,7 +1282,7 @@
     },
     {
       "key": "caddy",
-      "value": 2
+      "value": 3
     },
     {
       "key": "javadoc",
@@ -1294,7 +1294,7 @@
     },
     {
       "key": "c3",
-      "value": 23
+      "value": 24
     },
     {
       "key": "groq",
@@ -1302,7 +1302,7 @@
     },
     {
       "key": "pkl",
-      "value": 24
+      "value": 25
     },
     {
       "key": "sproto",
@@ -1330,7 +1330,7 @@
     },
     {
       "key": "zsh",
-      "value": 21
+      "value": 22
     },
     {
       "key": "robots_txt",
@@ -1342,7 +1342,7 @@
     },
     {
       "key": "bpftrace",
-      "value": 15
+      "value": 16
     },
     {
       "key": "jjdescription",
