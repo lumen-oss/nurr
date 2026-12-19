@@ -74,7 +74,7 @@
     },
     {
       "key": "c_sharp",
-      "value": 56
+      "value": 57
     },
     {
       "key": "cairo",
@@ -846,7 +846,7 @@
     },
     {
       "key": "roc",
-      "value": 42
+      "value": 43
     },
     {
       "key": "ron",
@@ -1070,7 +1070,7 @@
     },
     {
       "key": "unison",
-      "value": 41
+      "value": 42
     },
     {
       "key": "usd",
@@ -1198,11 +1198,11 @@
     },
     {
       "key": "ziggy",
-      "value": 21
+      "value": 22
     },
     {
       "key": "ziggy_schema",
-      "value": 22
+      "value": 23
     },
     {
       "key": "superhtml",
@@ -1254,7 +1254,7 @@
     },
     {
       "key": "razor",
-      "value": 8
+      "value": 9
     },
     {
       "key": "enforce",
