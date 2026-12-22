@@ -2574,7 +2574,7 @@
     },
     {
       "install_info": {
-        "revision": "039c8d0aa1deae00ddeb0374dd70bcc0ec56938d",
+        "revision": "70521bc96d5f09e7ac80effe0d563f45b68cdcfc",
         "url": "https://github.com/tree-sitter-grammars/tree-sitter-vim"
       },
       "lang": "vim",
