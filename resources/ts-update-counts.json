@@ -206,7 +206,7 @@
     },
     {
       "key": "elixir",
-      "value": 51
+      "value": 52
     },
     {
       "key": "elm",
@@ -498,7 +498,7 @@
     },
     {
       "key": "julia",
-      "value": 58
+      "value": 59
     },
     {
       "key": "just",
@@ -606,7 +606,7 @@
     },
     {
       "key": "mlir",
-      "value": 118
+      "value": 119
     },
     {
       "key": "muttrc",
@@ -710,7 +710,7 @@
     },
     {
       "key": "pod",
-      "value": 33
+      "value": 34
     },
     {
       "key": "poe_filter",
@@ -970,7 +970,7 @@
     },
     {
       "key": "systemverilog",
-      "value": 58
+      "value": 59
     },
     {
       "key": "t32",
@@ -994,7 +994,7 @@
     },
     {
       "key": "templ",
-      "value": 64
+      "value": 65
     },
     {
       "key": "terraform",
@@ -1070,7 +1070,7 @@
     },
     {
       "key": "unison",
-      "value": 44
+      "value": 45
     },
     {
       "key": "usd",
@@ -1346,6 +1346,10 @@
     },
     {
       "key": "jjdescription",
+      "value": 2
+    },
+    {
+      "key": "lean",
       "value": 2
     }
   ]
