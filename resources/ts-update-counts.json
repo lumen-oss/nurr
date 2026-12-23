@@ -134,11 +134,11 @@
     },
     {
       "key": "cue",
-      "value": 39
+      "value": 40
     },
     {
       "key": "d",
-      "value": 41
+      "value": 42
     },
     {
       "key": "dart",
@@ -234,7 +234,7 @@
     },
     {
       "key": "faust",
-      "value": 37
+      "value": 38
     },
     {
       "key": "fennel",
@@ -498,7 +498,7 @@
     },
     {
       "key": "julia",
-      "value": 56
+      "value": 58
     },
     {
       "key": "just",
@@ -550,7 +550,7 @@
     },
     {
       "key": "liquidsoap",
-      "value": 45
+      "value": 46
     },
     {
       "key": "llvm",
@@ -654,7 +654,7 @@
     },
     {
       "key": "ocaml",
-      "value": 57
+      "value": 58
     },
     {
       "key": "ocaml_interface",
@@ -674,7 +674,7 @@
     },
     {
       "key": "pascal",
-      "value": 39
+      "value": 40
     },
     {
       "key": "passwd",
@@ -686,7 +686,7 @@
     },
     {
       "key": "perl",
-      "value": 63
+      "value": 64
     },
     {
       "key": "php",
@@ -866,7 +866,7 @@
     },
     {
       "key": "scala",
-      "value": 76
+      "value": 77
     },
     {
       "key": "scfg",
@@ -1162,7 +1162,7 @@
     },
     {
       "key": "powershell",
-      "value": 57
+      "value": 58
     },
     {
       "key": "rescript",
@@ -1258,7 +1258,7 @@
     },
     {
       "key": "enforce",
-      "value": 20
+      "value": 21
     },
     {
       "key": "jinja",
@@ -1270,7 +1270,7 @@
     },
     {
       "key": "kcl",
-      "value": 10
+      "value": 11
     },
     {
       "key": "tera",
