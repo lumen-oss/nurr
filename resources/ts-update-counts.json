@@ -74,7 +74,7 @@
     },
     {
       "key": "c_sharp",
-      "value": 59
+      "value": 60
     },
     {
       "key": "cairo",
@@ -118,7 +118,7 @@
     },
     {
       "key": "cpp",
-      "value": 53
+      "value": 54
     },
     {
       "key": "css",
@@ -182,7 +182,7 @@
     },
     {
       "key": "earthfile",
-      "value": 42
+      "value": 43
     },
     {
       "key": "ebnf",
@@ -358,7 +358,7 @@
     },
     {
       "key": "graphql",
-      "value": 30
+      "value": 31
     },
     {
       "key": "groovy",
@@ -498,7 +498,7 @@
     },
     {
       "key": "julia",
-      "value": 59
+      "value": 60
     },
     {
       "key": "just",
@@ -590,7 +590,7 @@
     },
     {
       "key": "matlab",
-      "value": 62
+      "value": 63
     },
     {
       "key": "menhir",
@@ -690,11 +690,11 @@
     },
     {
       "key": "php",
-      "value": 59
+      "value": 60
     },
     {
       "key": "php_only",
-      "value": 65
+      "value": 66
     },
     {
       "key": "phpdoc",
@@ -1166,7 +1166,7 @@
     },
     {
       "key": "rescript",
-      "value": 42
+      "value": 43
     },
     {
       "key": "vrl",
@@ -1350,7 +1350,7 @@
     },
     {
       "key": "lean",
-      "value": 2
+      "value": 3
     }
   ]
 }
