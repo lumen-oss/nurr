@@ -418,11 +418,11 @@
     },
     {
       "key": "html",
-      "value": 40
+      "value": 41
     },
     {
       "key": "html_tags",
-      "value": 33
+      "value": 34
     },
     {
       "key": "htmldjango",
@@ -546,7 +546,7 @@
     },
     {
       "key": "liquid",
-      "value": 39
+      "value": 40
     },
     {
       "key": "liquidsoap",
@@ -582,11 +582,11 @@
     },
     {
       "key": "markdown",
-      "value": 55
+      "value": 56
     },
     {
       "key": "markdown_inline",
-      "value": 57
+      "value": 58
     },
     {
       "key": "matlab",
@@ -638,7 +638,7 @@
     },
     {
       "key": "nix",
-      "value": 90
+      "value": 91
     },
     {
       "key": "nqc",
@@ -834,7 +834,7 @@
     },
     {
       "key": "rnoweb",
-      "value": 29
+      "value": 30
     },
     {
       "key": "robot",
@@ -954,7 +954,7 @@
     },
     {
       "key": "svelte",
-      "value": 36
+      "value": 37
     },
     {
       "key": "swift",
@@ -994,7 +994,7 @@
     },
     {
       "key": "templ",
-      "value": 65
+      "value": 66
     },
     {
       "key": "terraform",
@@ -1114,7 +1114,7 @@
     },
     {
       "key": "vue",
-      "value": 36
+      "value": 37
     },
     {
       "key": "wgsl",
@@ -1138,7 +1138,7 @@
     },
     {
       "key": "xml",
-      "value": 45
+      "value": 46
     },
     {
       "key": "yaml",
@@ -1150,7 +1150,7 @@
     },
     {
       "key": "yuck",
-      "value": 34
+      "value": 35
     },
     {
       "key": "zathurarc",
@@ -1182,7 +1182,7 @@
     },
     {
       "key": "gaptst",
-      "value": 30
+      "value": 31
     },
     {
       "key": "glimmer_javascript",
@@ -1194,7 +1194,7 @@
     },
     {
       "key": "fsharp",
-      "value": 28
+      "value": 29
     },
     {
       "key": "ziggy",
@@ -1250,7 +1250,7 @@
     },
     {
       "key": "slim",
-      "value": 8
+      "value": 9
     },
     {
       "key": "razor",
@@ -1274,7 +1274,7 @@
     },
     {
       "key": "tera",
-      "value": 14
+      "value": 15
     },
     {
       "key": "blade",
@@ -1362,6 +1362,10 @@
     },
     {
       "key": "test",
+      "value": 3
+    },
+    {
+      "key": "tssexp",
       "value": 2
     }
   ]
