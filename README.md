@@ -12,7 +12,7 @@ and publishing them to `luarocks.org`.
 
 ## How it works
 
-Plugins are published using the [luarocks-tag-release](https://github.com/nvim-neorocks/luarocks-tag-release)
+Plugins are published using the [luarocks-tag-release](https://github.com/lumen-oss/luarocks-tag-release)
 action.
 
 ### Plugins
@@ -58,7 +58,7 @@ manually.
 - One workflow periodically generates the [tree-sitter-parsers.json](./tree-sitter-parsers.json)
   file, using nvim-treesitter as a source.
 - Another workflow uses that file as a matrix input, to generate
-  rockspecs (that use [`luarocks-build-tree-sitter-parser`](https://github.com/nvim-neorocks/luarocks-build-treesitter-parser))
+  rockspecs (that use [`luarocks-build-tree-sitter-parser`](https://github.com/lumen-oss/luarocks-build-treesitter-parser))
   and publishes them to luarocks.org.
 
 > [!NOTE]
