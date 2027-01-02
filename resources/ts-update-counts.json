@@ -2,7 +2,7 @@
   "update_counts": [
     {
       "key": "ada",
-      "value": 40
+      "value": 41
     },
     {
       "key": "agda",
@@ -10,15 +10,15 @@
     },
     {
       "key": "angular",
-      "value": 53
+      "value": 54
     },
     {
       "key": "apex",
-      "value": 55
+      "value": 56
     },
     {
       "key": "arduino",
-      "value": 37
+      "value": 38
     },
     {
       "key": "asm",
@@ -26,7 +26,7 @@
     },
     {
       "key": "astro",
-      "value": 34
+      "value": 35
     },
     {
       "key": "authzed",
@@ -34,11 +34,11 @@
     },
     {
       "key": "awk",
-      "value": 33
+      "value": 34
     },
     {
       "key": "bash",
-      "value": 52
+      "value": 53
     },
     {
       "key": "bass",
@@ -58,7 +58,7 @@
     },
     {
       "key": "bitbake",
-      "value": 35
+      "value": 36
     },
     {
       "key": "blueprint",
@@ -70,11 +70,11 @@
     },
     {
       "key": "c",
-      "value": 53
+      "value": 54
     },
     {
       "key": "c_sharp",
-      "value": 60
+      "value": 62
     },
     {
       "key": "cairo",
@@ -94,7 +94,7 @@
     },
     {
       "key": "cmake",
-      "value": 47
+      "value": 49
     },
     {
       "key": "comment",
@@ -118,7 +118,7 @@
     },
     {
       "key": "cpp",
-      "value": 54
+      "value": 55
     },
     {
       "key": "css",
@@ -130,7 +130,7 @@
     },
     {
       "key": "cuda",
-      "value": 39
+      "value": 40
     },
     {
       "key": "cue",
@@ -138,19 +138,19 @@
     },
     {
       "key": "d",
-      "value": 42
+      "value": 43
     },
     {
       "key": "dart",
-      "value": 45
+      "value": 46
     },
     {
       "key": "devicetree",
-      "value": 35
+      "value": 36
     },
     {
       "key": "dhall",
-      "value": 37
+      "value": 38
     },
     {
       "key": "diff",
@@ -162,11 +162,11 @@
     },
     {
       "key": "djot",
-      "value": 38
+      "value": 39
     },
     {
       "key": "dockerfile",
-      "value": 33
+      "value": 34
     },
     {
       "key": "dot",
@@ -174,15 +174,15 @@
     },
     {
       "key": "doxygen",
-      "value": 32
+      "value": 33
     },
     {
       "key": "dtd",
-      "value": 42
+      "value": 43
     },
     {
       "key": "earthfile",
-      "value": 43
+      "value": 44
     },
     {
       "key": "ebnf",
@@ -190,7 +190,7 @@
     },
     {
       "key": "ecma",
-      "value": 38
+      "value": 39
     },
     {
       "key": "editorconfig",
@@ -206,11 +206,11 @@
     },
     {
       "key": "elixir",
-      "value": 52
+      "value": 53
     },
     {
       "key": "elm",
-      "value": 41
+      "value": 42
     },
     {
       "key": "elsa",
@@ -226,7 +226,7 @@
     },
     {
       "key": "erlang",
-      "value": 60
+      "value": 61
     },
     {
       "key": "facility",
@@ -234,7 +234,7 @@
     },
     {
       "key": "faust",
-      "value": 38
+      "value": 39
     },
     {
       "key": "fennel",
@@ -250,11 +250,11 @@
     },
     {
       "key": "fish",
-      "value": 39
+      "value": 40
     },
     {
       "key": "foam",
-      "value": 32
+      "value": 33
     },
     {
       "key": "forth",
@@ -262,7 +262,7 @@
     },
     {
       "key": "fortran",
-      "value": 67
+      "value": 68
     },
     {
       "key": "fsh",
@@ -278,11 +278,11 @@
     },
     {
       "key": "gdscript",
-      "value": 48
+      "value": 49
     },
     {
       "key": "gdshader",
-      "value": 40
+      "value": 41
     },
     {
       "key": "git_config",
@@ -310,11 +310,11 @@
     },
     {
       "key": "glimmer",
-      "value": 32
+      "value": 33
     },
     {
       "key": "glsl",
-      "value": 32
+      "value": 33
     },
     {
       "key": "gn",
@@ -322,11 +322,11 @@
     },
     {
       "key": "gnuplot",
-      "value": 46
+      "value": 47
     },
     {
       "key": "go",
-      "value": 49
+      "value": 50
     },
     {
       "key": "goctl",
@@ -346,7 +346,7 @@
     },
     {
       "key": "gotmpl",
-      "value": 46
+      "value": 47
     },
     {
       "key": "gowork",
@@ -358,11 +358,11 @@
     },
     {
       "key": "graphql",
-      "value": 31
+      "value": 32
     },
     {
       "key": "groovy",
-      "value": 40
+      "value": 41
     },
     {
       "key": "gstlaunch",
@@ -370,15 +370,15 @@
     },
     {
       "key": "hack",
-      "value": 34
+      "value": 35
     },
     {
       "key": "hare",
-      "value": 33
+      "value": 34
     },
     {
       "key": "haskell",
-      "value": 45
+      "value": 46
     },
     {
       "key": "haskell_persistent",
@@ -386,15 +386,15 @@
     },
     {
       "key": "hcl",
-      "value": 39
-    },
-    {
-      "key": "heex",
       "value": 40
     },
     {
+      "key": "heex",
+      "value": 41
+    },
+    {
       "key": "helm",
-      "value": 43
+      "value": 44
     },
     {
       "key": "hjson",
@@ -402,7 +402,7 @@
     },
     {
       "key": "hlsl",
-      "value": 33
+      "value": 34
     },
     {
       "key": "hlsplaylist",
@@ -418,15 +418,15 @@
     },
     {
       "key": "html",
-      "value": 41
+      "value": 42
     },
     {
       "key": "html_tags",
-      "value": 34
+      "value": 35
     },
     {
       "key": "htmldjango",
-      "value": 31
+      "value": 32
     },
     {
       "key": "http",
@@ -442,7 +442,7 @@
     },
     {
       "key": "idl",
-      "value": 50
+      "value": 51
     },
     {
       "key": "ini",
@@ -454,7 +454,7 @@
     },
     {
       "key": "ispc",
-      "value": 32
+      "value": 33
     },
     {
       "key": "janet_simple",
@@ -462,15 +462,15 @@
     },
     {
       "key": "java",
-      "value": 48
+      "value": 49
     },
     {
       "key": "javascript",
-      "value": 41
+      "value": 42
     },
     {
       "key": "jq",
-      "value": 32
+      "value": 33
     },
     {
       "key": "jsdoc",
@@ -490,15 +490,15 @@
     },
     {
       "key": "jsonnet",
-      "value": 31
-    },
-    {
-      "key": "jsx",
       "value": 32
     },
     {
+      "key": "jsx",
+      "value": 33
+    },
+    {
       "key": "julia",
-      "value": 61
+      "value": 62
     },
     {
       "key": "just",
@@ -506,7 +506,7 @@
     },
     {
       "key": "kconfig",
-      "value": 33
+      "value": 34
     },
     {
       "key": "kdl",
@@ -518,7 +518,7 @@
     },
     {
       "key": "koto",
-      "value": 54
+      "value": 55
     },
     {
       "key": "kusto",
@@ -530,11 +530,11 @@
     },
     {
       "key": "latex",
-      "value": 45
+      "value": 46
     },
     {
       "key": "ledger",
-      "value": 40
+      "value": 41
     },
     {
       "key": "leo",
@@ -546,11 +546,11 @@
     },
     {
       "key": "liquid",
-      "value": 40
+      "value": 41
     },
     {
       "key": "liquidsoap",
-      "value": 46
+      "value": 47
     },
     {
       "key": "llvm",
@@ -558,7 +558,7 @@
     },
     {
       "key": "lua",
-      "value": 47
+      "value": 48
     },
     {
       "key": "luadoc",
@@ -570,19 +570,19 @@
     },
     {
       "key": "luau",
-      "value": 33
+      "value": 34
     },
     {
       "key": "m68k",
-      "value": 30
+      "value": 31
     },
     {
       "key": "make",
-      "value": 35
+      "value": 36
     },
     {
       "key": "markdown",
-      "value": 56
+      "value": 57
     },
     {
       "key": "markdown_inline",
@@ -590,7 +590,7 @@
     },
     {
       "key": "matlab",
-      "value": 63
+      "value": 64
     },
     {
       "key": "menhir",
@@ -598,15 +598,15 @@
     },
     {
       "key": "mermaid",
-      "value": 30
+      "value": 31
     },
     {
       "key": "meson",
-      "value": 46
+      "value": 47
     },
     {
       "key": "mlir",
-      "value": 121
+      "value": 122
     },
     {
       "key": "muttrc",
@@ -622,11 +622,11 @@
     },
     {
       "key": "nickel",
-      "value": 43
+      "value": 44
     },
     {
       "key": "nim",
-      "value": 36
+      "value": 37
     },
     {
       "key": "nim_format_string",
@@ -638,15 +638,15 @@
     },
     {
       "key": "nix",
-      "value": 91
+      "value": 93
     },
     {
       "key": "nqc",
-      "value": 31
+      "value": 32
     },
     {
       "key": "objc",
-      "value": 35
+      "value": 36
     },
     {
       "key": "objdump",
@@ -654,11 +654,11 @@
     },
     {
       "key": "ocaml",
-      "value": 58
+      "value": 59
     },
     {
       "key": "ocaml_interface",
-      "value": 57
+      "value": 58
     },
     {
       "key": "ocamllex",
@@ -666,7 +666,7 @@
     },
     {
       "key": "odin",
-      "value": 36
+      "value": 37
     },
     {
       "key": "org",
@@ -674,7 +674,7 @@
     },
     {
       "key": "pascal",
-      "value": 40
+      "value": 41
     },
     {
       "key": "passwd",
@@ -682,7 +682,7 @@
     },
     {
       "key": "pem",
-      "value": 34
+      "value": 35
     },
     {
       "key": "perl",
@@ -690,11 +690,11 @@
     },
     {
       "key": "php",
-      "value": 60
+      "value": 61
     },
     {
       "key": "php_only",
-      "value": 66
+      "value": 67
     },
     {
       "key": "phpdoc",
@@ -710,7 +710,7 @@
     },
     {
       "key": "pod",
-      "value": 34
+      "value": 35
     },
     {
       "key": "poe_filter",
@@ -718,7 +718,7 @@
     },
     {
       "key": "pony",
-      "value": 33
+      "value": 34
     },
     {
       "key": "printf",
@@ -766,7 +766,7 @@
     },
     {
       "key": "purescript",
-      "value": 36
+      "value": 37
     },
     {
       "key": "pymanifest",
@@ -774,11 +774,11 @@
     },
     {
       "key": "python",
-      "value": 59
+      "value": 60
     },
     {
       "key": "ql",
-      "value": 35
+      "value": 36
     },
     {
       "key": "qmldir",
@@ -786,7 +786,7 @@
     },
     {
       "key": "qmljs",
-      "value": 36
+      "value": 37
     },
     {
       "key": "query",
@@ -810,7 +810,7 @@
     },
     {
       "key": "rbs",
-      "value": 37
+      "value": 38
     },
     {
       "key": "re2c",
@@ -818,7 +818,7 @@
     },
     {
       "key": "readline",
-      "value": 32
+      "value": 33
     },
     {
       "key": "regex",
@@ -838,7 +838,7 @@
     },
     {
       "key": "robot",
-      "value": 37
+      "value": 38
     },
     {
       "key": "robots",
@@ -858,7 +858,7 @@
     },
     {
       "key": "ruby",
-      "value": 45
+      "value": 46
     },
     {
       "key": "rust",
@@ -866,7 +866,7 @@
     },
     {
       "key": "scala",
-      "value": 77
+      "value": 78
     },
     {
       "key": "scfg",
@@ -882,7 +882,7 @@
     },
     {
       "key": "slang",
-      "value": 39
+      "value": 40
     },
     {
       "key": "slint",
@@ -890,7 +890,7 @@
     },
     {
       "key": "smali",
-      "value": 33
+      "value": 34
     },
     {
       "key": "smithy",
@@ -898,7 +898,7 @@
     },
     {
       "key": "snakemake",
-      "value": 37
+      "value": 38
     },
     {
       "key": "solidity",
@@ -906,7 +906,7 @@
     },
     {
       "key": "soql",
-      "value": 51
+      "value": 52
     },
     {
       "key": "sosl",
@@ -914,7 +914,7 @@
     },
     {
       "key": "sourcepawn",
-      "value": 36
+      "value": 37
     },
     {
       "key": "sparql",
@@ -922,11 +922,11 @@
     },
     {
       "key": "sql",
-      "value": 64
+      "value": 65
     },
     {
       "key": "squirrel",
-      "value": 32
+      "value": 33
     },
     {
       "key": "ssh_config",
@@ -934,7 +934,7 @@
     },
     {
       "key": "starlark",
-      "value": 37
+      "value": 38
     },
     {
       "key": "strace",
@@ -950,15 +950,15 @@
     },
     {
       "key": "surface",
-      "value": 30
+      "value": 31
     },
     {
       "key": "svelte",
-      "value": 37
+      "value": 38
     },
     {
       "key": "swift",
-      "value": 88
+      "value": 90
     },
     {
       "key": "sxhkdrc",
@@ -966,11 +966,11 @@
     },
     {
       "key": "systemtap",
-      "value": 31
+      "value": 32
     },
     {
       "key": "systemverilog",
-      "value": 59
+      "value": 60
     },
     {
       "key": "t32",
@@ -990,15 +990,15 @@
     },
     {
       "key": "teal",
-      "value": 38
+      "value": 39
     },
     {
       "key": "templ",
-      "value": 66
+      "value": 67
     },
     {
       "key": "terraform",
-      "value": 38
+      "value": 39
     },
     {
       "key": "textproto",
@@ -1010,11 +1010,11 @@
     },
     {
       "key": "tiger",
-      "value": 31
+      "value": 32
     },
     {
       "key": "tlaplus",
-      "value": 42
+      "value": 43
     },
     {
       "key": "tmux",
@@ -1034,7 +1034,7 @@
     },
     {
       "key": "tsx",
-      "value": 37
+      "value": 38
     },
     {
       "key": "turtle",
@@ -1046,7 +1046,7 @@
     },
     {
       "key": "typescript",
-      "value": 40
+      "value": 41
     },
     {
       "key": "typespec",
@@ -1070,7 +1070,7 @@
     },
     {
       "key": "unison",
-      "value": 45
+      "value": 46
     },
     {
       "key": "usd",
@@ -1086,11 +1086,11 @@
     },
     {
       "key": "vala",
-      "value": 33
+      "value": 34
     },
     {
       "key": "vento",
-      "value": 33
+      "value": 34
     },
     {
       "key": "verilog",
@@ -1098,31 +1098,31 @@
     },
     {
       "key": "vhdl",
-      "value": 71
+      "value": 72
     },
     {
       "key": "vhs",
-      "value": 34
+      "value": 35
     },
     {
       "key": "vim",
-      "value": 51
+      "value": 53
     },
     {
       "key": "vimdoc",
-      "value": 47
+      "value": 49
     },
     {
       "key": "vue",
-      "value": 37
+      "value": 38
     },
     {
       "key": "wgsl",
-      "value": 32
+      "value": 33
     },
     {
       "key": "wgsl_bevy",
-      "value": 34
+      "value": 35
     },
     {
       "key": "wing",
@@ -1138,7 +1138,7 @@
     },
     {
       "key": "xml",
-      "value": 46
+      "value": 47
     },
     {
       "key": "yaml",
@@ -1166,7 +1166,7 @@
     },
     {
       "key": "rescript",
-      "value": 43
+      "value": 44
     },
     {
       "key": "vrl",
@@ -1178,23 +1178,23 @@
     },
     {
       "key": "gap",
-      "value": 37
+      "value": 38
     },
     {
       "key": "gaptst",
-      "value": 31
+      "value": 32
     },
     {
       "key": "glimmer_javascript",
-      "value": 37
+      "value": 38
     },
     {
       "key": "glimmer_typescript",
-      "value": 39
+      "value": 40
     },
     {
       "key": "fsharp",
-      "value": 29
+      "value": 30
     },
     {
       "key": "ziggy",
@@ -1206,15 +1206,15 @@
     },
     {
       "key": "superhtml",
-      "value": 42
+      "value": 43
     },
     {
       "key": "gren",
-      "value": 9
+      "value": 10
     },
     {
       "key": "xresources",
-      "value": 51
+      "value": 52
     },
     {
       "key": "desktop",
@@ -1234,7 +1234,7 @@
     },
     {
       "key": "runescript",
-      "value": 1
+      "value": 2
     },
     {
       "key": "circom",
@@ -1246,7 +1246,7 @@
     },
     {
       "key": "idris",
-      "value": 6
+      "value": 7
     },
     {
       "key": "slim",
@@ -1254,15 +1254,15 @@
     },
     {
       "key": "razor",
-      "value": 11
+      "value": 13
     },
     {
       "key": "enforce",
-      "value": 21
+      "value": 22
     },
     {
       "key": "jinja",
-      "value": 16
+      "value": 17
     },
     {
       "key": "jinja_inline",
@@ -1270,15 +1270,15 @@
     },
     {
       "key": "kcl",
-      "value": 11
+      "value": 12
     },
     {
       "key": "tera",
-      "value": 15
+      "value": 16
     },
     {
       "key": "blade",
-      "value": 14
+      "value": 15
     },
     {
       "key": "caddy",
@@ -1290,11 +1290,11 @@
     },
     {
       "key": "brightscript",
-      "value": 4
+      "value": 5
     },
     {
       "key": "c3",
-      "value": 26
+      "value": 27
     },
     {
       "key": "groq",
@@ -1302,7 +1302,7 @@
     },
     {
       "key": "pkl",
-      "value": 27
+      "value": 28
     },
     {
       "key": "sproto",
@@ -1310,7 +1310,7 @@
     },
     {
       "key": "wxml",
-      "value": 3
+      "value": 4
     },
     {
       "key": "rifleconf",
@@ -1318,7 +1318,7 @@
     },
     {
       "key": "snl",
-      "value": 4
+      "value": 5
     },
     {
       "key": "kitty",
@@ -1330,7 +1330,7 @@
     },
     {
       "key": "zsh",
-      "value": 24
+      "value": 25
     },
     {
       "key": "robots_txt",
@@ -1338,7 +1338,7 @@
     },
     {
       "key": "kos",
-      "value": 7
+      "value": 8
     },
     {
       "key": "bpftrace",
@@ -1350,7 +1350,7 @@
     },
     {
       "key": "lean",
-      "value": 6
+      "value": 7
     },
     {
       "key": "cst",
